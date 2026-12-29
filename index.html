@@ -259,6 +259,7 @@
 
     <footer>
       <p id="contactPerson">联系人：Aaron Zhu</p>
+      <p id="zipCode">邮编：212008</p>
       <p><span id="contactLabel">联系邮箱：</span><a class="mail" href="mailto:zjhr2003@gmail.com">zjhr2003@gmail.com</a></p>
       <p class="copy">© ZHENJIANG HAIRUN ELECTRONICS CO.,LTD</p>
     </footer>
@@ -352,6 +353,7 @@
           remove: "移除",
           contact: "联系邮箱：",
           contactPerson: "联系人：Aaron Zhu",
+          zipCode: "邮编：212008",
           mailSubject: function (no) { return "订单 " + no + " - 镇江海润电子有限公司"; },
           mailLines: function (no, lines, total) {
             return ["订单号：" + no, ""].concat(lines).concat(["", "合计：" + total, "", "收货人姓名：", "收货地址：", "联系电话：", "", "（付款备注已写订单号）"]);
@@ -376,6 +378,7 @@
           remove: "Remove",
           contact: "Contact email: ",
           contactPerson: "Contact: Aaron Zhu",
+          zipCode: "ZIP: 212008",
           mailSubject: function (no) { return "Order " + no + " - HAIRUN"; },
           mailLines: function (no, lines, total) {
             return ["Order number: " + no, ""].concat(lines).concat(["", "Total: " + total, "", "Name:", "Shipping address:", "Phone:", "", "(Order number included in the PayPal payment note)"]);
@@ -697,6 +700,7 @@
         $("continueBtn").textContent = s.continueShopping;
         $("contactLabel").textContent = s.contact;
         $("contactPerson").textContent = s.contactPerson;
+        $("zipCode").textContent = s.zipCode;
         $("usdNote").hidden = lang !== "en";
         $("paymentZh").hidden = lang !== "zh";
         $("paymentEn").hidden = lang !== "en";
